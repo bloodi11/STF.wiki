@@ -2,7 +2,7 @@
 
 [[https://github.com/bloodi11/STF/blob/master/efekt_09.PNG]]
 [[https://github.com/bloodi11/STF/blob/master/ef2.PNG]]
-[[https://github.com/bloodi11/STF/blob/master/ef3.PNG]]
+[[https://github.com/bloodi11/STF/blob/master/ef4.PNG]]
 
 
 
